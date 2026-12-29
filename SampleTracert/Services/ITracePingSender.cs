@@ -1,6 +1,6 @@
 using System.Net;
 
-namespace TracertSample.Services;
+namespace SampleTracert.Services;
 
 /// <summary>
 /// Sends ICMP echo requests with a given time-to-live. Wraps <see cref="System.Net.NetworkInformation.Ping"/> so the controller can be unit tested.

@@ -1,0 +1,11 @@
+@SampleTracert_HostAddress = http://localhost:5116
+
+GET {{SampleTracert_HostAddress}}/api/info
+Accept: application/json
+
+###
+
+GET {{SampleTracert_HostAddress}}/api/tracert/google.com?maxHops=30
+Accept: application/json
+
+###

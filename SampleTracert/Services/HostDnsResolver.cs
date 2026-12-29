@@ -1,7 +1,7 @@
 using System.Net;
 using System.Net.Sockets;
 
-namespace TracertSample.Services;
+namespace SampleTracert.Services;
 
 /// <summary>
 /// <see cref="IDnsResolver"/> implementation backed by <see cref="Dns"/>.

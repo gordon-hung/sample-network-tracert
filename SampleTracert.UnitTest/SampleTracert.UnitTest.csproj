@@ -21,7 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\TracertSample\TracertSample.csproj" />
+    <ProjectReference Include="..\SampleTracert\SampleTracert.csproj" />
   </ItemGroup>
 
 </Project>

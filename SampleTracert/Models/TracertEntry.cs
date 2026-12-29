@@ -1,6 +1,6 @@
 ﻿using System.Net.NetworkInformation;
 
-namespace TracertSample.Models;
+namespace SampleTracert.Models;
 
 public class TracertEntry
 {

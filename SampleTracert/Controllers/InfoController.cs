@@ -3,7 +3,7 @@ using System.Net;
 using System.Reflection;
 using Microsoft.AspNetCore.Mvc;
 
-namespace TracertSample.Controllers;
+namespace SampleTracert.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]

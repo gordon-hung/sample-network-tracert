@@ -6,11 +6,11 @@ using Microsoft.AspNetCore.Mvc;
 
 using NSubstitute;
 
-using TracertSample.Controllers;
-using TracertSample.Models;
-using TracertSample.Services;
+using SampleTracert.Controllers;
+using SampleTracert.Models;
+using SampleTracert.Services;
 
-namespace TracertSample.UnitTest.Controllers;
+namespace SampleTracert.UnitTest.Controllers;
 
 public class TracertControllerTests
 {

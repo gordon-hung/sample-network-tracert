@@ -1,6 +1,6 @@
 using System.Net;
 
-namespace TracertSample.Services;
+namespace SampleTracert.Services;
 
 /// <summary>
 /// Resolves host names and addresses. Wraps <see cref="Dns"/> so the controller can be unit tested.

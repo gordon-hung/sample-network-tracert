@@ -1,6 +1,6 @@
-# ghlearning-network-tracert-sample
+# sample-network-tracert
 
-[![.NET](https://github.com/gordon-hung/ghlearning-network-tracert-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-network-tracert-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-network-tracert-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-network-tracert-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-network-tracert-sample)
+[![.NET](https://github.com/gordon-hung/sample-network-tracert/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-tracert/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-network-tracert) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-tracert/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-tracert)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -24,8 +24,8 @@ tracert google.com
 
 | Project | Responsibility |
 |---|---|
-| `TracertSample` | Web API. `TracertController` resolves the domain and walks the route hop by hop. `Services/IDnsResolver` (`HostDnsResolver`) wraps `Dns`; `Services/ITracePingSender` (`TracePingSender`) wraps `Ping`. `Models/TracertEntry` describes one hop. |
-| `TracertSample.UnitTest` | Unit tests for the controllers, `TracertEntry` and the service implementations (against localhost). |
+| `SampleTracert` | Web API. `TracertController` resolves the domain and walks the route hop by hop. `Services/IDnsResolver` (`HostDnsResolver`) wraps `Dns`; `Services/ITracePingSender` (`TracePingSender`) wraps `Ping`. `Models/TracertEntry` describes one hop. |
+| `SampleTracert.UnitTest` | Unit tests for the controllers, `TracertEntry` and the service implementations (against localhost). |
 
 ## API
 
@@ -43,10 +43,10 @@ Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download).
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project TracertSample
+dotnet run --project SampleTracert
 ```
 
-Open `/swagger` to try the API, or use `TracertSample/TracertSample.http`.
+Open `/swagger` to try the API, or use `SampleTracert/SampleTracert.http`.
 
 ## Custom ping payloads on Linux
 

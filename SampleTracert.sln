@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.11.35208.52
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TracertSample", "TracertSample\TracertSample.csproj", "{1A0B96E6-008E-42B5-9DC6-DF10F57865AF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleTracert", "SampleTracert\SampleTracert.csproj", "{1A0B96E6-008E-42B5-9DC6-DF10F57865AF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TracertSample.UnitTest", "TracertSample.UnitTest\TracertSample.UnitTest.csproj", "{C34F34AF-7FDD-423B-B763-373BEF4E667C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleTracert.UnitTest", "SampleTracert.UnitTest\SampleTracert.UnitTest.csproj", "{C34F34AF-7FDD-423B-B763-373BEF4E667C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

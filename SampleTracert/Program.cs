@@ -4,7 +4,7 @@ using System.Text.Json.Serialization;
 
 using Microsoft.AspNetCore.Mvc;
 
-using TracertSample.Services;
+using SampleTracert.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 

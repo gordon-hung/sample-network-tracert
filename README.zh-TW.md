@@ -1,6 +1,6 @@
-# ghlearning-network-tracert-sample
+# sample-network-tracert
 
-[![.NET](https://github.com/gordon-hung/ghlearning-network-tracert-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-network-tracert-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-network-tracert-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-network-tracert-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-network-tracert-sample)
+[![.NET](https://github.com/gordon-hung/sample-network-tracert/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-tracert/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-network-tracert) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-tracert/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-tracert)
 
 [English](README.md) | **繁體中文**
 
@@ -24,8 +24,8 @@ tracert google.com
 
 | 專案 | 職責 |
 |---|---|
-| `TracertSample` | Web API。`TracertController` 解析網域後逐跳追蹤路徑。`Services/IDnsResolver`（`HostDnsResolver`）包裝 `Dns`；`Services/ITracePingSender`（`TracePingSender`）包裝 `Ping`。`Models/TracertEntry` 描述一個躍點。 |
-| `TracertSample.UnitTest` | Controller、`TracertEntry` 與服務實作（對 localhost）的單元測試。 |
+| `SampleTracert` | Web API。`TracertController` 解析網域後逐跳追蹤路徑。`Services/IDnsResolver`（`HostDnsResolver`）包裝 `Dns`；`Services/ITracePingSender`（`TracePingSender`）包裝 `Ping`。`Models/TracertEntry` 描述一個躍點。 |
+| `SampleTracert.UnitTest` | Controller、`TracertEntry` 與服務實作（對 localhost）的單元測試。 |
 
 ## API
 
@@ -43,10 +43,10 @@ tracert google.com
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project TracertSample
+dotnet run --project SampleTracert
 ```
 
-開啟 `/swagger` 試用 API，或使用 `TracertSample/TracertSample.http`。
+開啟 `/swagger` 試用 API，或使用 `SampleTracert/SampleTracert.http`。
 
 ## Linux 上的自訂 ping 承載資料
 

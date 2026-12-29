@@ -2,9 +2,9 @@ using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.TestHost;
 using Microsoft.Extensions.DependencyInjection;
-using TracertSample.Controllers;
+using SampleTracert.Controllers;
 
-namespace TracertSample.UnitTest;
+namespace SampleTracert.UnitTest;
 
 /// <summary>
 /// Hosts the real startup pipeline in memory. Everything that would leave the process is replaced by the caller.

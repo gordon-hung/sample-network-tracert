@@ -4,10 +4,10 @@ using System.Net.NetworkInformation;
 
 using Microsoft.AspNetCore.Mvc;
 
-using TracertSample.Models;
-using TracertSample.Services;
+using SampleTracert.Models;
+using SampleTracert.Services;
 
-namespace TracertSample.Controllers;
+namespace SampleTracert.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]

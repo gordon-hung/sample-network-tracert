@@ -1,8 +1,8 @@
 using System.Net.NetworkInformation;
 
-using TracertSample.Models;
+using SampleTracert.Models;
 
-namespace TracertSample.UnitTest.Models;
+namespace SampleTracert.UnitTest.Models;
 
 public class TracertEntryTests
 {

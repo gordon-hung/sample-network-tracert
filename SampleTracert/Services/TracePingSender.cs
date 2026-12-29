@@ -1,7 +1,7 @@
 using System.Net;
 using System.Net.NetworkInformation;
 
-namespace TracertSample.Services;
+namespace SampleTracert.Services;
 
 /// <summary>
 /// <see cref="ITracePingSender"/> implementation backed by <see cref="Ping"/>.

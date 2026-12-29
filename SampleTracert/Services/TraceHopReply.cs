@@ -1,7 +1,7 @@
 using System.Net;
 using System.Net.NetworkInformation;
 
-namespace TracertSample.Services;
+namespace SampleTracert.Services;
 
 /// <summary>
 /// The reply to one ICMP echo request sent with a limited time-to-live.

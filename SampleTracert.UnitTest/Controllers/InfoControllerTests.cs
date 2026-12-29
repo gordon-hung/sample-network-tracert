@@ -4,9 +4,9 @@ using Microsoft.AspNetCore.Hosting;
 
 using NSubstitute;
 
-using TracertSample.Controllers;
+using SampleTracert.Controllers;
 
-namespace TracertSample.UnitTest.Controllers;
+namespace SampleTracert.UnitTest.Controllers;
 
 public class InfoControllerTests
 {

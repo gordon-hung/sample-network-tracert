@@ -3,9 +3,9 @@ using System.Net.NetworkInformation;
 using System.Text.Json;
 using Microsoft.Extensions.DependencyInjection;
 using NSubstitute;
-using TracertSample.Services;
+using SampleTracert.Services;
 
-namespace TracertSample.UnitTest;
+namespace SampleTracert.UnitTest;
 
 public class StartupTests
 {

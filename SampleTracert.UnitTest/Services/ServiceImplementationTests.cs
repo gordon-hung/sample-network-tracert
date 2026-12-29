@@ -1,9 +1,9 @@
 using System.Net;
 using System.Net.NetworkInformation;
 
-using TracertSample.Services;
+using SampleTracert.Services;
 
-namespace TracertSample.UnitTest.Services;
+namespace SampleTracert.UnitTest.Services;
 
 public class ServiceImplementationTests
 {
