@@ -1,6 +1,6 @@
 # sample-network-tracert
 
-[![.NET](https://github.com/gordon-hung/sample-network-tracert/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-tracert/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-network-tracert) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-tracert/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-tracert)
+[![.NET](https://github.com/gordon-hung/sample-network-tracert/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-tracert/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-network-tracert) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-tracert/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-tracert)
 
 **English** | [繁體中文](README.zh-TW.md)
 
